@@ -1,4 +1,4 @@
-# **A Unified Mathematical Framework for Principled Intelligence:  
+# A Unified Mathematical Framework for Principled Intelligence:  
 Categorical–Geometric–Thermodynamic Synthesis of Learning, Reasoning, and Automation**  
 *An Interdisciplinary PhD-Level Blueprint for Next-Generation AI Architectures*
 
